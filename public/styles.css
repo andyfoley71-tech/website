@@ -88,3 +88,47 @@ h3{font-size:1.2rem;line-height:1.25;margin:.2rem 0 .55rem}
  a{color:inherit;text-decoration:none}
  .cv-role ul{padding-left:5mm}
 }
+/* Editorial redesign inspired by supplied reference */
+:root{--ink:#192c29;--muted:#465650;--paper:#f3f0e8;--white:#fdfbf5;--line:#d8d8ce;--accent:#214d40;--accent2:#e1e9dc;--gold:#a55a40;--max:960px}
+body{font-size:16px;line-height:1.65;overflow-wrap:break-word}
+.site-header{background:#fbf9f3;color:var(--ink);border-bottom:1px solid #e1ded5}
+.nav{padding:1.05rem 1.5rem;gap:1.5rem}
+.brand{color:var(--ink);font-size:.95rem;letter-spacing:0}
+.nav-links{gap:1.15rem}
+.nav-links a{color:var(--ink);font-size:.88rem}
+.nav-links a[aria-current=page]{color:#98482f;text-decoration:underline}
+main{padding-top:0}
+.hero{display:block;background:#15332e;color:#faf7ed;margin-inline:calc((100% - 100vw)/2);padding:clamp(3.5rem,7vw,6rem) 1.5rem;min-height:510px}
+.hero-inner{max-width:calc(var(--max) - 3rem);margin:auto}
+.hero .eyebrow{color:#efbc9e;letter-spacing:.14em;font-size:.76rem}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em}
+.hero h1{font-size:clamp(3.2rem,7.3vw,6rem);line-height:.96;margin:.7rem 0 1.5rem;max-width:760px}
+.hero p{color:#e0ebe3;font-size:1.04rem;max-width:530px;margin:.65rem 0}
+.hero .button{background:#e6efdf;color:#17342e;border-color:#e6efdf}
+.hero .button.secondary{background:transparent;color:#fff;border-color:#79938a}
+.button{border-radius:4px;padding:.65rem 1rem;font-size:.9rem}
+.section{padding:3rem 0}
+h2{font-size:clamp(2rem,4.5vw,3.45rem);line-height:1.08}
+.showcase{border:0;padding-top:3rem}
+.showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.project-tile{display:block;min-width:0;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none}
+.project-tile:hover h3{text-decoration:underline}
+.tile-art{height:185px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:1.2rem;overflow:hidden}
+.ai-art{background:#dbe8e1}.cloud-art{background:#23483e;color:#f6f3e8}.product-art{background:#e9dfd0}
+.mini-panel,.roadmap{background:#fbfcf7;border:2px solid #41665a;border-radius:10px;padding:1rem;width:100%;max-width:215px;box-shadow:0 5px 15px #18392b12}
+.mini-panel small,.roadmap small{display:block;font-size:.58rem;letter-spacing:.08em;font-weight:800}
+.mini-panel strong,.cloud-art>strong{display:block;font:2.7rem/1.1 Georgia,serif}
+.mini-panel span,.cloud-art small{font-size:.68rem}
+.mini-line{height:5px;background:#b6d2c4;margin-top:8px;border-radius:3px}.mini-line.short{width:65%}
+.platform-diagram{display:flex;gap:.6rem;align-items:center;margin-bottom:.8rem;font-size:.8rem}.platform-diagram span{border:1px solid #94b5a7;padding:.35rem .6rem;border-radius:4px}
+.roadmap i{display:block;height:9px;margin:8px 0;background:#a8bca7;border-radius:2px;width:85%}.roadmap i:nth-of-type(2){width:65%;margin-left:15%}.roadmap i:nth-of-type(3){width:55%;margin-left:30%;background:#c28e6f}.roadmap i:nth-of-type(4){width:45%;margin-left:45%}.roadmap strong{font-size:.75rem}
+.tile-copy{padding:1rem}.tile-copy span{font-size:.75rem;color:var(--muted)}.tile-copy h3{margin:.35rem 0}.tile-copy p{font-size:.9rem;margin:0;color:var(--muted)}
+.card,.case,.metric,.cv-sheet{border-radius:6px;background:var(--white);box-shadow:none}
+.case-grid section{background:#f1f0e9;border-radius:4px}
+.metric b{font-family:Georgia,serif;font-weight:400}
+.pill{border-radius:3px}
+.site-footer{background:#15332e}
+.page-intro{padding-top:3rem}
+@media(max-width:760px){.hero{min-height:0;padding:3.5rem 1.4rem}.hero h1{font-size:clamp(2.8rem,9vw,4.8rem)}.showcase-grid{grid-template-columns:1fr}.tile-art{height:170px}.nav-links{gap:.8rem}.section{padding:2rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black}.hero{margin:0;min-height:0;background:white;color:black;padding:0}.hero p,.hero .eyebrow{color:black}.showcase{display:none}.cv-sheet{border:0;padding:0}.cv-section{break-inside:auto}.cv-role{break-inside:avoid}.page-intro{display:none}.cv-header h1{font-size:25pt}}
