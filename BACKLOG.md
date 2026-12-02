@@ -32,3 +32,5 @@ All source codes below appear in `public/index.html`. Complete these tasks befor
 ## Evidence status
 
 No independently verifiable KPI reports, project artefacts, AI assurance documents or benefits cases were supplied with the source CV and notes. The current portfolio therefore uses **source-reported** wording rather than claiming independent verification.
+## Personal section
+- [ ] **SRC-RACE-01** — Confirm race year, team and historical results for La Ruta, including the first-European-finishers distinction. Add approved personal race photos with dates, captions and permission to publish. The current wording describes Andrew's recollection; illustrations are original decorative graphics, not race photographs.
